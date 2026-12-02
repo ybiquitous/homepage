@@ -75,7 +75,7 @@
     "mdast-util-assert": "^5.0.0",
     "mini-css-extract-plugin": "^2.10.2",
     "postcss": "^8.5.33",
-    "postcss-loader": "^8.2.1",
+    "postcss-loader": "^8.2.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "rehype-autolink-headings": "^7.1.0",
     "rehype-highlight": "^7.0.2",

@@ -57,7 +57,7 @@
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-react": "^8.1.5",
     "@jsdevtools/rehype-toc": "^3.0.2",
-    "@percy/cli": "^1.33.1",
+    "@percy/cli": "^1.33.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@tsconfig/strictest": "^2.0.9",
     "@types/node": "^26.6.11",
